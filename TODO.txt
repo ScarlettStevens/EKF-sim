@@ -1,0 +1,4 @@
+EKF structured version TODO:
+- Tune processNoiseCovar for specific projectile/sensor setups.
+- Add optional augmented-state EKF if drag coefficient or mass should be estimated.
+- Add unit tests against the original batch/sequential estimators.
